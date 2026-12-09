@@ -75,7 +75,7 @@
     "jest-environment-jsdom": "~30.3.0",
     "jest-environment-node": "~30.3.0",
     "jest-util": "~30.3.0",
-    "jsonc-eslint-parser": "^2.1.0",
+    "jsonc-eslint-parser": "^3.3.2",
     "multer": "^2.1.1",
     "nx": "22.7.5",
     "postcss": "8.4.38",
